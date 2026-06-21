@@ -1,0 +1,10 @@
+{
+  "name": "proxmox",
+  "displayName": "Proxmox VE Administration",
+  "version": "0.1.0",
+  "description": "Administer Proxmox VE (PVE) hosts and clusters — VMs (qm), LXC containers (pct), storage (pvesm/ZFS/LVM-thin/Ceph), networking, firewall, backups and restore (vzdump/PBS), clustering (pvecm), high availability (ha-manager) and replication (pvesr), users/tokens (pveum), and the REST API (pvesh), plus performance tuning for guests. Hybrid advise/execute with safety guardrails and a read-only preflight helper.",
+  "author": {
+    "name": "Yu Shen"
+  },
+  "keywords": ["proxmox", "pve", "virtualization", "kvm", "qemu", "lxc", "ceph", "zfs", "vzdump", "homelab", "sysadmin"]
+}

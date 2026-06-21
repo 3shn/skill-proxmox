@@ -1,0 +1,24 @@
+{
+  "name": "3shn-proxmox",
+  "owner": {
+    "name": "Yu Shen"
+  },
+  "metadata": {
+    "description": "Proxmox VE administration tooling for Claude Code.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "proxmox",
+      "source": "./",
+      "description": "Administer Proxmox VE (PVE) hosts and clusters: VMs (qm), LXC containers (pct), storage (pvesm/ZFS/LVM-thin/Ceph), networking, firewall, backups and restore (vzdump/PBS), clustering (pvecm), high availability (ha-manager) and replication (pvesr), users/tokens (pveum), and the REST API (pvesh), plus guest performance tuning. Hybrid advise/execute model with safety guardrails for destructive operations.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Yu Shen"
+      },
+      "license": "MIT",
+      "category": "development",
+      "tags": ["proxmox", "pve", "virtualization", "kvm", "lxc", "ceph", "zfs", "vzdump", "homelab", "sysadmin"]
+    }
+  ]
+}
